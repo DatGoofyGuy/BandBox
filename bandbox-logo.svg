@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1964 512" role="img" aria-label="BandBox">
+  <title>BandBox</title>
+  <rect x="0" y="0" width="1964" height="512" rx="112" fill="#15171f"/>
+  <g transform="translate(256 256) scale(1.15) translate(-264 -256)">
+  <rect x="124" y="96" width="44" height="320" rx="12" fill="#f4f1e8"/>
+  <rect x="184" y="96" width="164" height="56" rx="12" fill="#3ddbc4"/>
+  <rect x="312" y="162" width="76" height="56" rx="12" fill="#ffc94a"/>
+  <rect x="184" y="228" width="60" height="56" rx="12" fill="#ff8f5a"/>
+  <rect x="260" y="228" width="88" height="56" rx="12" fill="#ff8f5a"/>
+  <rect x="328" y="294" width="76" height="56" rx="12" fill="#a98bff"/>
+  <rect x="184" y="360" width="72" height="56" rx="12" fill="#6cc4ff"/>
+  <rect x="272" y="360" width="92" height="56" rx="12" fill="#6cc4ff"/>
+  </g>
+  <path fill="#f4f1e8" d="M500 144h128v32h-128zM500 176h32v32h-32zM628 176h32v32h-32zM500 208h32v32h-32zM628 208h32v32h-32zM500 240h128v32h-128zM500 272h32v32h-32zM628 272h32v32h-32zM500 304h32v32h-32zM628 304h32v32h-32zM500 336h128v32h-128zM724 208h96v32h-96zM820 240h32v32h-32zM724 272h128v32h-128zM692 304h32v32h-32zM820 304h32v32h-32zM724 336h128v32h-128zM884 208h128v32h-128zM884 240h32v32h-32zM1012 240h32v32h-32zM884 272h32v32h-32zM1012 272h32v32h-32zM884 304h32v32h-32zM1012 304h32v32h-32zM884 336h32v32h-32zM1012 336h32v32h-32zM1204 144h32v32h-32zM1204 176h32v32h-32zM1108 208h128v32h-128zM1076 240h32v32h-32zM1204 240h32v32h-32zM1076 272h32v32h-32zM1204 272h32v32h-32zM1076 304h32v32h-32zM1204 304h32v32h-32zM1108 336h128v32h-128z"/>
+  <path fill="#3ddbc4" d="M1268 144h128v32h-128zM1268 176h32v32h-32zM1396 176h32v32h-32zM1268 208h32v32h-32zM1396 208h32v32h-32zM1268 240h128v32h-128zM1268 272h32v32h-32zM1396 272h32v32h-32zM1268 304h32v32h-32zM1396 304h32v32h-32zM1268 336h128v32h-128zM1492 208h96v32h-96zM1460 240h32v32h-32zM1588 240h32v32h-32zM1460 272h32v32h-32zM1588 272h32v32h-32zM1460 304h32v32h-32zM1588 304h32v32h-32zM1492 336h96v32h-96zM1652 208h32v32h-32zM1780 208h32v32h-32zM1684 240h32v32h-32zM1748 240h32v32h-32zM1716 272h32v32h-32zM1684 304h32v32h-32zM1748 304h32v32h-32zM1652 336h32v32h-32zM1780 336h32v32h-32z"/>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="BandBox">
+  <title>BandBox</title>
+  <rect x="0" y="0" width="512" height="512" rx="112" fill="#15171f"/>
+  <g transform="translate(256 256) scale(1.15) translate(-264 -256)">
+  <rect x="124" y="96" width="44" height="320" rx="12" fill="#f4f1e8"/>
+  <rect x="184" y="96" width="164" height="56" rx="12" fill="#3ddbc4"/>
+  <rect x="312" y="162" width="76" height="56" rx="12" fill="#ffc94a"/>
+  <rect x="184" y="228" width="60" height="56" rx="12" fill="#ff8f5a"/>
+  <rect x="260" y="228" width="88" height="56" rx="12" fill="#ff8f5a"/>
+  <rect x="328" y="294" width="76" height="56" rx="12" fill="#a98bff"/>
+  <rect x="184" y="360" width="72" height="56" rx="12" fill="#6cc4ff"/>
+  <rect x="272" y="360" width="92" height="56" rx="12" fill="#6cc4ff"/>
+  </g>
+</svg>
